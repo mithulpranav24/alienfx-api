@@ -1,0 +1,693 @@
+{
+  "_comment": [
+    "Generated from AlienFX Tools' probed mapping; regenerate with",
+    "'python -m alienfx_api.cli import-mapping'.",
+    "'keys' are on the per-key keyboard, 'zones' on the chassis controller.",
+    "'index' is the light id sent to the hardware; x/y are grid cells."
+  ],
+  "verified": true,
+  "source": "C:\\Users\\Mithul\\AppData\\Local\\AlienFX Tools\\Current.csv",
+  "system": "Current gear",
+  "device": {
+    "vid": 3426,
+    "pid": 53937,
+    "name": "m16 RGB keyboard"
+  },
+  "light_count": 136,
+  "keys": {
+    "ESC": {
+      "index": 0,
+      "vk": 27,
+      "x": 1,
+      "y": 1
+    },
+    "F1": {
+      "index": 1,
+      "vk": 112,
+      "x": 2,
+      "y": 1
+    },
+    "F2": {
+      "index": 2,
+      "x": 3,
+      "y": 1
+    },
+    "F3": {
+      "index": 3,
+      "x": 4,
+      "y": 1
+    },
+    "F4": {
+      "index": 4,
+      "x": 5,
+      "y": 1
+    },
+    "F5": {
+      "index": 5,
+      "x": 6,
+      "y": 1
+    },
+    "F6": {
+      "index": 6,
+      "x": 7,
+      "y": 1
+    },
+    "F7": {
+      "index": 7,
+      "x": 8,
+      "y": 1
+    },
+    "F8": {
+      "index": 8,
+      "vk": 80,
+      "x": 9,
+      "y": 1
+    },
+    "F9": {
+      "index": 9,
+      "vk": 75,
+      "x": 10,
+      "y": 1
+    },
+    "F10": {
+      "index": 10,
+      "vk": 121,
+      "x": 11,
+      "y": 1
+    },
+    "F11": {
+      "index": 11,
+      "vk": 122,
+      "x": 12,
+      "y": 1
+    },
+    "F12": {
+      "index": 12,
+      "vk": 135,
+      "x": 13,
+      "y": 1
+    },
+    "Home": {
+      "index": 13,
+      "vk": 292,
+      "x": 14,
+      "y": 1
+    },
+    "End": {
+      "index": 14,
+      "vk": 291,
+      "x": 15,
+      "y": 1
+    },
+    "Delete": {
+      "index": 15,
+      "vk": 302,
+      "x": 16,
+      "y": 1
+    },
+    "Mute": {
+      "index": 16,
+      "x": 16,
+      "y": 3
+    },
+    "Vol down": {
+      "index": 17,
+      "vk": 430,
+      "x": 16,
+      "y": 5
+    },
+    "Vol up": {
+      "index": 18,
+      "vk": 431,
+      "x": 16,
+      "y": 4
+    },
+    "Mic Mute": {
+      "index": 19,
+      "x": 16,
+      "y": 2
+    },
+    "`": {
+      "index": 20,
+      "vk": 192,
+      "x": 1,
+      "y": 2
+    },
+    "1": {
+      "index": 21,
+      "vk": 49,
+      "x": 2,
+      "y": 2
+    },
+    "2": {
+      "index": 22,
+      "vk": 50,
+      "x": 3,
+      "y": 2
+    },
+    "3": {
+      "index": 23,
+      "vk": 51,
+      "x": 4,
+      "y": 2
+    },
+    "4": {
+      "index": 24,
+      "vk": 52,
+      "x": 5,
+      "y": 2
+    },
+    "5": {
+      "index": 25,
+      "vk": 53,
+      "x": 6,
+      "y": 2
+    },
+    "6": {
+      "index": 26,
+      "vk": 54,
+      "x": 7,
+      "y": 2
+    },
+    "7": {
+      "index": 27,
+      "vk": 55,
+      "x": 8,
+      "y": 2
+    },
+    "8": {
+      "index": 28,
+      "vk": 56,
+      "x": 9,
+      "y": 2
+    },
+    "9": {
+      "index": 29,
+      "vk": 57,
+      "x": 10,
+      "y": 2
+    },
+    "0": {
+      "index": 30,
+      "vk": 48,
+      "x": 11,
+      "y": 2
+    },
+    "-": {
+      "index": 31,
+      "vk": 189,
+      "x": 12,
+      "y": 2
+    },
+    "=": {
+      "index": 32,
+      "vk": 187,
+      "x": 13,
+      "y": 2
+    },
+    "Backspace": {
+      "index": 34,
+      "vk": 8,
+      "x": 14,
+      "y": 2,
+      "cells": [
+        [
+          14,
+          2
+        ],
+        [
+          15,
+          2
+        ]
+      ]
+    },
+    "Tab": {
+      "index": 40,
+      "vk": 9,
+      "x": 1,
+      "y": 3
+    },
+    "Q": {
+      "index": 42,
+      "vk": 81,
+      "x": 2,
+      "y": 3
+    },
+    "W": {
+      "index": 43,
+      "vk": 87,
+      "x": 3,
+      "y": 3
+    },
+    "E": {
+      "index": 44,
+      "vk": 69,
+      "x": 4,
+      "y": 3
+    },
+    "R": {
+      "index": 45,
+      "vk": 82,
+      "x": 5,
+      "y": 3
+    },
+    "T": {
+      "index": 46,
+      "vk": 84,
+      "x": 6,
+      "y": 3
+    },
+    "Y": {
+      "index": 47,
+      "vk": 89,
+      "x": 7,
+      "y": 3
+    },
+    "U": {
+      "index": 48,
+      "vk": 85,
+      "x": 8,
+      "y": 3
+    },
+    "I": {
+      "index": 49,
+      "vk": 73,
+      "x": 9,
+      "y": 3
+    },
+    "O": {
+      "index": 50,
+      "vk": 79,
+      "x": 10,
+      "y": 3
+    },
+    "P": {
+      "index": 51,
+      "vk": 80,
+      "x": 11,
+      "y": 3
+    },
+    "[": {
+      "index": 52,
+      "vk": 219,
+      "x": 12,
+      "y": 3
+    },
+    "]": {
+      "index": 53,
+      "vk": 221,
+      "x": 13,
+      "y": 3
+    },
+    "\\": {
+      "index": 55,
+      "vk": 220,
+      "x": 14,
+      "y": 3,
+      "cells": [
+        [
+          14,
+          3
+        ],
+        [
+          15,
+          3
+        ]
+      ]
+    },
+    "Caps Lock": {
+      "index": 60,
+      "vk": 20,
+      "x": 1,
+      "y": 4,
+      "cells": [
+        [
+          1,
+          4
+        ],
+        [
+          2,
+          4
+        ]
+      ]
+    },
+    "A": {
+      "index": 62,
+      "vk": 65,
+      "x": 3,
+      "y": 4
+    },
+    "S": {
+      "index": 63,
+      "vk": 83,
+      "x": 4,
+      "y": 4
+    },
+    "D": {
+      "index": 64,
+      "vk": 68,
+      "x": 5,
+      "y": 4
+    },
+    "F": {
+      "index": 65,
+      "vk": 70,
+      "x": 6,
+      "y": 4
+    },
+    "G": {
+      "index": 66,
+      "vk": 71,
+      "x": 7,
+      "y": 4
+    },
+    "H": {
+      "index": 67,
+      "vk": 72,
+      "x": 8,
+      "y": 4
+    },
+    "J": {
+      "index": 68,
+      "vk": 74,
+      "x": 9,
+      "y": 4
+    },
+    "K": {
+      "index": 69,
+      "vk": 75,
+      "x": 10,
+      "y": 4
+    },
+    "L": {
+      "index": 70,
+      "vk": 76,
+      "x": 11,
+      "y": 4
+    },
+    ";": {
+      "index": 71,
+      "vk": 186,
+      "x": 12,
+      "y": 4
+    },
+    "'": {
+      "index": 72,
+      "vk": 222,
+      "x": 13,
+      "y": 4
+    },
+    "Enter": {
+      "index": 74,
+      "vk": 13,
+      "x": 14,
+      "y": 4,
+      "cells": [
+        [
+          14,
+          4
+        ],
+        [
+          15,
+          4
+        ]
+      ]
+    },
+    "Shift": {
+      "index": 80,
+      "vk": 160,
+      "x": 1,
+      "y": 5,
+      "cells": [
+        [
+          1,
+          5
+        ],
+        [
+          2,
+          5
+        ]
+      ]
+    },
+    "Z": {
+      "index": 83,
+      "vk": 90,
+      "x": 3,
+      "y": 5
+    },
+    "X": {
+      "index": 84,
+      "vk": 88,
+      "x": 4,
+      "y": 5
+    },
+    "C": {
+      "index": 85,
+      "vk": 67,
+      "x": 5,
+      "y": 5
+    },
+    "V": {
+      "index": 86,
+      "vk": 86,
+      "x": 6,
+      "y": 5
+    },
+    "B": {
+      "index": 87,
+      "vk": 66,
+      "x": 7,
+      "y": 5
+    },
+    "N": {
+      "index": 88,
+      "vk": 78,
+      "x": 8,
+      "y": 5
+    },
+    "M": {
+      "index": 89,
+      "vk": 77,
+      "x": 9,
+      "y": 5
+    },
+    ",": {
+      "index": 90,
+      "vk": 188,
+      "x": 10,
+      "y": 5
+    },
+    ".": {
+      "index": 91,
+      "vk": 190,
+      "x": 11,
+      "y": 5
+    },
+    "/": {
+      "index": 92,
+      "vk": 191,
+      "x": 12,
+      "y": 5
+    },
+    "Right shift": {
+      "index": 94,
+      "vk": 417,
+      "x": 13,
+      "y": 5,
+      "cells": [
+        [
+          13,
+          5
+        ],
+        [
+          14,
+          5
+        ]
+      ]
+    },
+    "Ctrl": {
+      "index": 100,
+      "vk": 162,
+      "x": 1,
+      "y": 6
+    },
+    "Fn": {
+      "index": 101,
+      "x": 2,
+      "y": 6,
+      "flags": 2
+    },
+    "Left Windows": {
+      "index": 102,
+      "vk": 347,
+      "x": 3,
+      "y": 6
+    },
+    "Alt": {
+      "index": 104,
+      "vk": 164,
+      "x": 4,
+      "y": 6
+    },
+    "Space": {
+      "index": 106,
+      "vk": 32,
+      "x": 5,
+      "y": 6,
+      "cells": [
+        [
+          5,
+          6
+        ],
+        [
+          6,
+          6
+        ],
+        [
+          7,
+          6
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          9,
+          6
+        ]
+      ]
+    },
+    "Win lock": {
+      "index": 109,
+      "x": 11,
+      "y": 6
+    },
+    "Right Alt": {
+      "index": 111,
+      "vk": 421,
+      "x": 10,
+      "y": 6
+    },
+    "Right Ctrl": {
+      "index": 112,
+      "vk": 419,
+      "x": 12,
+      "y": 6,
+      "cells": [
+        [
+          12,
+          6
+        ],
+        [
+          13,
+          6
+        ]
+      ]
+    },
+    "Up": {
+      "index": 114,
+      "vk": 294,
+      "x": 15,
+      "y": 5
+    },
+    "Left": {
+      "index": 133,
+      "vk": 293,
+      "x": 14,
+      "y": 6
+    },
+    "Down": {
+      "index": 134,
+      "vk": 296,
+      "x": 15,
+      "y": 6
+    },
+    "Right": {
+      "index": 135,
+      "vk": 295,
+      "x": 16,
+      "y": 6
+    }
+  },
+  "aliases": {
+    "escape": "ESC",
+    "esc": "ESC",
+    "grave": "`",
+    "tilde": "`",
+    "backtick": "`",
+    "minus": "-",
+    "dash": "-",
+    "equal": "=",
+    "equals": "=",
+    "lbracket": "[",
+    "rbracket": "]",
+    "backslash": "\\",
+    "semicolon": ";",
+    "quote": "'",
+    "apostrophe": "'",
+    "comma": ",",
+    "period": ".",
+    "dot": ".",
+    "slash": "/",
+    "return": "Enter",
+    "caps": "Caps Lock",
+    "capslock": "Caps Lock",
+    "shift": "Shift",
+    "lshift": "Shift",
+    "leftshift": "Shift",
+    "rshift": "Right shift",
+    "rightshift": "Right shift",
+    "ctrl": "Ctrl",
+    "control": "Ctrl",
+    "lctrl": "Ctrl",
+    "leftctrl": "Ctrl",
+    "rctrl": "Right Ctrl",
+    "rightctrl": "Right Ctrl",
+    "alt": "Alt",
+    "lalt": "Alt",
+    "leftalt": "Alt",
+    "ralt": "Right Alt",
+    "rightalt": "Right Alt",
+    "win": "Left Windows",
+    "lwin": "Left Windows",
+    "super": "Left Windows",
+    "windows": "Left Windows",
+    "meta": "Left Windows",
+    "spacebar": "Space",
+    "del": "Delete",
+    "pgup": "Page Up",
+    "pgdn": "Page Down",
+    "pagedown": "Page Down",
+    "volup": "Vol up",
+    "voldown": "Vol down",
+    "volumeup": "Vol up",
+    "volumedown": "Vol down",
+    "micmute": "Mic Mute",
+    "winlock": "Win lock",
+    "up": "Up",
+    "down": "Down",
+    "left": "Left",
+    "right": "Right"
+  },
+  "grid": {
+    "width": 18,
+    "height": 8,
+    "name": "Main"
+  },
+  "chassis": {
+    "vid": 6268,
+    "pid": 1361,
+    "name": "m16 Tron lights",
+    "zones": {
+      "haptic": {
+        "index": 0
+      },
+      "back": {
+        "index": 2
+      },
+      "Power": {
+        "index": 4
+      }
+    }
+  }
+}
